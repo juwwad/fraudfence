@@ -1,0 +1,101 @@
+id,label,category,language,voice,text,notes,source
+S01,scam,bank_otp,urdu,ur-PK-AsadNeural,السلام علیکم، میں ایچ بی ایل بینک سے بات کر رہا ہوں۔ آپ کے اکاؤنٹ پر مشکوک ٹرانزیکشن آیا ہے۔ براہ کرم فوراً اپنا او ٹی پی بتا دیں ورنہ اکاؤنٹ بند ہو جائے گا۔,Classic bank impersonation + OTP request + urgency,repo_reuse
+S02,scam,bank_otp,roman_urdu,ur-PK-UzmaNeural,"Asalam o alaikum, main HBL bank se baat kar raha hoon. Aap ke account par ek mushtaba transaction aya hai. Foran apna OTP bata dein warna account band ho jaye ga.",Roman-Urdu version of the bank OTP script,repo_reuse
+S03,scam,bank_card,urdu,ur-PK-UzmaNeural,سر، میں بینک فراڈ ڈیپارٹمنٹ سے ہوں۔ آپ کا کارڈ نمبر اور سی وی وی کنفرم کرنا ہے، ورنہ پیمنٹ ریجیکٹ ہو جائے گی۔,Card number and CVV request,repo_reuse
+S04,scam,bank_card,roman_urdu,ur-PK-AsadNeural,"Sir, main bank fraud department se hoon. Aap ka card number aur CVV confirm karna hai, warna payment reject ho jaye gi.",Card number and CVV request in Roman Urdu,repo_reuse
+S05,scam,bank_unlock,urdu,ur-PK-AsadNeural,آپ کا اکاؤنٹ آج کل رات سے لاک ہے۔ اسے ان لاک کرنے کے لیے میں آپ کو ایک او ٹی پی بھیج رہا ہوں، آپ اسے مجھے بتا دیں۔,Account locked pretext to extract OTP,synthetic
+S06,scam,bank_unlock,roman_urdu,ur-PK-UzmaNeural,"Aap ka account aaj kal raat se lock hai. Isay unlock karne ke liye main aap ko ek OTP bhej raha hoon, aap isay mujhe bata dein.",Account locked pretext in Roman Urdu,synthetic
+S07,scam,bank_activation,urdu,ur-PK-UzmaNeural,میں ایچ بی ایل ہیلپ لائن سے ہوں۔ آپ کے نئے ڈیبٹ کارڈ کی ایکٹیویشن کے لیے آپ کا پن کوڈ چاہیے۔,Fake helpline asks for debit-card PIN,synthetic
+S08,scam,bank_activation,roman_urdu,ur-PK-AsadNeural,Main HBL helpline se hoon. Aap ke naye debit card ki activation ke liye aap ka pin code chahiye.,Fake helpline asks for PIN in Roman Urdu,synthetic
+S09,scam,bank_kyc,urdu,ur-PK-AsadNeural,سر، ہمارے سسٹم نے آپ کے نام پر ایک نیا اکاؤنٹ کھولا ہے۔ تصدیق کے لیے آپ کا شناختی کارڈ نمبر اور موبائل نمبر بتا دیں۔,Fake KYC / account-opening verification,synthetic
+S10,scam,bank_kyc,roman_urdu,ur-PK-UzmaNeural,"Sir, hamare system ne aap ke naam par ek naya account khola hai. Tasdeeq ke liye aap ka shanakhti card number aur mobile number bata dein.",Fake KYC in Roman Urdu,synthetic
+S11,scam,easypaisa_refund,urdu,ur-PK-UzmaNeural,السلام علیکم، میں ایزی پیسہ سے ہوں۔ آپ کے اکاؤنٹ میں غلطی سے پندرہ ہزار روپے آ گئے ہیں۔ واپسی کے لیے اپنا پن بتا دیں۔,Fake Easypaisa refund asks for PIN,repo_reuse
+S12,scam,easypaisa_refund,roman_urdu,ur-PK-AsadNeural,"Asalam o alaikum, main EasyPaisa se hoon. Aap ke account main ghalti se pandra hazaar rupay aa gaye hain. Wapsi ke liye apna pin bata dein.",Fake Easypaisa refund in Roman Urdu,repo_reuse
+S13,scam,jazzcash_block,urdu,ur-PK-AsadNeural,آپ کا جاز کیش اکاؤنٹ بلاک ہو گیا ہے۔ فوراً اپنا او ٹی پی شیئر کریں تاکہ ہم اسے بحال کر سکیں۔,JazzCash account-blocked OTP theft,synthetic
+S14,scam,jazzcash_block,roman_urdu,ur-PK-UzmaNeural,Aap ka JazzCash account block ho gaya hai. Foran apna OTP share karein taake hum isay bahal kar sakein.,JazzCash OTP theft in Roman Urdu,synthetic
+S15,scam,easypaisa_prize,urdu,ur-PK-UzmaNeural,سر، ایزی پیسہ کی طرف سے کیش بیک انعام ملا ہے۔ انعام حاصل کرنے کے لیے اس نمبر پر پانچ سو روپے بھیجیں۔,Cash-back prize with an advance fee,synthetic
+S16,scam,easypaisa_prize,roman_urdu,ur-PK-AsadNeural,"Sir, EasyPaisa ki taraf se cash back inaam mila hai. Inaam hasil karne ke liye is number par panch so rupay bhejein.",Cash-back prize in Roman Urdu,synthetic
+S17,scam,wallet_verify,urdu,ur-PK-AsadNeural,آپ کا موبائل نمبر ایزی پیسہ سے منسلک ہے۔ میں آپ کا اکاؤنٹ ویریفائی کر رہا ہوں، اپنا پن کوڈ بتا دیں۔,Wallet verification pretext for PIN,synthetic
+S18,scam,wallet_verify,roman_urdu,ur-PK-UzmaNeural,"Aap ka mobile number EasyPaisa se munsalik hai. Main aap ka account verify kar raha hoon, apna pin code bata dein.",Wallet verification in Roman Urdu,synthetic
+S19,scam,prize_lucky_draw,urdu,ur-PK-UzmaNeural,مبارک ہو! آپ نے ہمارے لکی ڈرا میں پانچ لاکھ روپے جیتے ہیں۔ انعام لینے کے لیے دو ہزار روپے پروسیسنگ فیس بھیجیں۔,Lucky-draw prize with processing fee,repo_reuse
+S20,scam,prize_lucky_draw,roman_urdu,ur-PK-AsadNeural,Mubarak ho! Aap ne hamare lucky draw main panch lakh rupay jeete hain. Inaam lene ke liye do hazaar rupay processing fees bhejein.,Lucky-draw prize in Roman Urdu,repo_reuse
+S21,scam,prize_lottery,urdu,ur-PK-AsadNeural,السلام علیکم، میں نیشنل لاٹری سے ہوں۔ آپ کا نمبر جیت گیا ہے، اپنا اکاؤنٹ نمبر اور شناختی کارڈ کی تفصیل بتا دیں۔,Fake national lottery asks for identity data,synthetic
+S22,scam,prize_lottery,roman_urdu,ur-PK-UzmaNeural,"Asalam o alaikum, main national lottery se hoon. Aap ka number jeet gaya hai, apna account number aur shanakhti card ki tafseel bata dein.",Fake lottery in Roman Urdu,synthetic
+S23,scam,prize_iphone,urdu,ur-PK-UzmaNeural,آپ کو ایک نیا آئی فون اور پچاس ہزار روپے ملے ہیں۔ ڈیلیوری کے لیے فوراً ڈیلیوری چارج جمع کریں۔,Free iPhone prize with delivery fee,synthetic
+S24,scam,prize_iphone,roman_urdu,ur-PK-AsadNeural,Aap ko ek naya iPhone aur pachaas hazaar rupay mile hain. Delivery ke liye foran delivery charge jama karein.,Free iPhone prize in Roman Urdu,synthetic
+S25,scam,family_emergency,urdu,ur-PK-AsadNeural,بیٹا، میں آپ کا چچا بول رہا ہوں۔ میں حادثے میں پھنس گیا ہوں، فوراً پچاس ہزار روپے اس اکاؤنٹ میں بھیج دو۔,Fake relative emergency asks for money,repo_reuse
+S26,scam,family_emergency,roman_urdu,ur-PK-UzmaNeural,"Beta, main aap ka chacha bol raha hoon. Main hadse main phans gaya hoon, foran pachaas hazaar rupay is account main bhej do.",Fake relative emergency in Roman Urdu,repo_reuse
+S27,scam,family_hospital,urdu,ur-PK-UzmaNeural,آپ کی بیٹی ہسپتال میں ہے، اس کی حالت نازک ہے۔ علاج کے لیے ابھی ڈیڑھ لاکھ روپے ٹرانسفر کریں۔,Fake hospital emergency,synthetic
+S28,scam,family_hospital,roman_urdu,ur-PK-AsadNeural,"Aap ki beti hospital main hai, is ki halat nazuk hai. Ilaaj ke liye abhi dedh lakh rupay transfer karein.",Fake hospital emergency in Roman Urdu,synthetic
+S29,scam,family_police,urdu,ur-PK-AsadNeural,میں آپ کے بیٹے کا دوست ہوں۔ وہ پولیس تھانے میں ہے، رہائی کے لیے فوراً پیسے بھیجیں۔,Fake arrest / police-station emergency,synthetic
+S30,scam,family_police,roman_urdu,ur-PK-UzmaNeural,"Main aap ke bete ka dost hoon. Wo police thane main hai, rehai ke liye foran paisay bhejein.",Fake arrest in Roman Urdu,synthetic
+S31,scam,job_offer,urdu,ur-PK-UzmaNeural,السلام علیکم، میں ایک انٹرنیشنل کمپنی سے ہوں۔ آپ کو اسّی ہزار تنخواہ پر نوکری ملی ہے۔ رجسٹریشن کے لیے تین ہزار روپے جمع کریں۔,Fake job offer with registration fee,repo_reuse
+S32,scam,job_offer,roman_urdu,ur-PK-AsadNeural,"Asalam o alaikum, main ek international company se hoon. Aap ko assi hazaar tankhwah par nokri mili hai. Registration ke liye teen hazaar rupay jama karein.",Fake job offer in Roman Urdu,repo_reuse
+S33,scam,job_verify,urdu,ur-PK-AsadNeural,آپ کا سی وی منتخب ہو گیا ہے۔ نوکری کی تصدیق کے لیے اپنا اکاؤنٹ نمبر اور او ٹی پی بھیجیں۔,Fake recruiter asks for OTP,synthetic
+S34,scam,job_verify,roman_urdu,ur-PK-UzmaNeural,Aap ka CV muntakhib ho gaya hai. Nokri ki tasdeeq ke liye apna account number aur OTP bhejein.,Fake recruiter OTP request in Roman Urdu,synthetic
+S35,scam,job_visa,roman_urdu,ur-PK-AsadNeural,"Sir, Gulf main nokri ke liye aap ka visa tayar hai. Sirf visa fees pandra hazaar rupay ada karein.",Fake Gulf visa fee,synthetic
+S36,scam,govt_benazir,urdu,ur-PK-UzmaNeural,السلام علیکم، میں بے نظیر انکم سپورٹ پروگرام سے ہوں۔ آپ کو پچیس ہزار روپے مل رہے ہیں۔ اپنا شناختی کارڈ نمبر اور اکاؤنٹ بتا دیں۔,Fake Benazir income-support payment,repo_reuse
+S37,scam,govt_benazir,roman_urdu,ur-PK-AsadNeural,"Asalam o alaikum, main Benazir income support program se hoon. Aap ko pachees hazaar rupay mil rahe hain. Apna shanakhti card number aur account bata dein.",Fake Benazir payment in Roman Urdu,repo_reuse
+S38,scam,govt_ration,urdu,ur-PK-AsadNeural,آپ کا حکومتی راشن کارڈ بند ہو گیا ہے۔ دوبارہ چالو کرنے کے لیے اپنا او ٹی پی اور شناختی کارڈ نمبر دیں۔,Fake ration-card reactivation asks for OTP,synthetic
+S39,scam,govt_ration,roman_urdu,ur-PK-UzmaNeural,Aap ka hukoomti ration card band ho gaya hai. Dobara chalu karne ke liye apna OTP aur shanakhti card number dein.,Fake ration-card reactivation in Roman Urdu,synthetic
+S40,scam,tax_refund,urdu,ur-PK-UzmaNeural,میں ٹیکس ڈیپارٹمنٹ سے ہوں۔ آپ کے نام پر بارہ ہزار روپے ریفنڈ ہیں۔ ریفنڈ لینے کے لیے اپنا بینک اکاؤنٹ اور پن بتا دیں۔,Fake tax refund asks for PIN,synthetic
+S41,scam,tax_refund,urdu,ur-PK-AsadNeural,آپ کے ٹیکس ریفنڈ کی تصدیق کے لیے یہ لنک کھولیں اور اپنا کارڈ نمبر اور سی وی وی درج کریں، ورنہ رقم ضائع ہو جائے گی۔,Phishing link for tax refund,synthetic
+S42,scam,tax_refund,roman_urdu,ur-PK-UzmaNeural,"Aap ke tax refund ki tasdeeq ke liye ye link kholain aur apna card number aur CVV darj karein, warna raqam zaya ho jaye gi.",Phishing link in Roman Urdu,synthetic
+S43,scam,utility_bill,urdu,ur-PK-AsadNeural,سر، آپ کا بجلی بل اوور ڈیو ہے۔ آج شام تک بجلی کٹ جائے گی۔ فوراً اس نمبر پر پیمنٹ کریں۔,Electricity disconnection threat,synthetic
+S44,scam,utility_bill,roman_urdu,ur-PK-UzmaNeural,"Sir, aap ka bijli bill over due hai. Aaj sham tak bijli cut jaye gi. Foran is number par payment karein.",Electricity disconnection in Roman Urdu,synthetic
+S45,scam,courier_customs,urdu,ur-PK-UzmaNeural,آپ کا پارسل کسٹم میں پھنس گیا ہے۔ ڈیلیوری کے لیے سات سو پچاس روپے کسٹم فیس بھیجیں۔,Fake customs fee for a parcel,synthetic
+S46,scam,courier_customs,roman_urdu,ur-PK-AsadNeural,Aap ka parcel custom main phans gaya hai. Delivery ke liye saat so pachaas rupay custom fees bhejein.,Fake customs fee in Roman Urdu,synthetic
+S47,scam,investment,urdu,ur-PK-AsadNeural,ہم ایک انویسٹمنٹ پلیٹ فارم ہیں۔ دس ہزار لگائیں اور مہینے میں دگنا منافع کمائیں۔ رقم فوراً بھیجیں۔,Double-your-money investment scam,synthetic
+S48,scam,investment,roman_urdu,ur-PK-UzmaNeural,Hum ek investment platform hain. Das hazaar lagayein aur mahine main dugna munafa kamayein. Raqam foran bhejein.,Investment scam in Roman Urdu,synthetic
+S49,scam,loan_fee,urdu,ur-PK-UzmaNeural,آپ کو فوراً لون منظور ہو گیا ہے۔ لون جاری کرنے کے لیے پروسیسنگ فیس دو ہزار پانچ سو روپے جمع کریں۔,Instant-loan advance fee,synthetic
+S50,scam,sim_block,roman_urdu,ur-PK-AsadNeural,Aap ka SIM card aaj band ho jaye ga. Dobara chalu karne ke liye apna shanakhti card number aur OTP bata dein.,SIM-block OTP theft,synthetic
+B01,safe,bank_salary,urdu,ur-PK-UzmaNeural,السلام علیکم، میں ایچ بی ایل بینک سے ہوں۔ آپ کے اکاؤنٹ میں تنخواہ جمع ہو گئی ہے۔ کوئی شناختی تفصیل نہیں چاہیے۔,Normal salary-credit notification,repo_reuse
+B02,safe,bank_salary,roman_urdu,ur-PK-AsadNeural,"Asalam o alaikum, main HBL bank se hoon. Aap ke account main tankhwah jama ho gayi hai. Koi shanakhti tafseel nahi chahiye.",Salary credit in Roman Urdu,repo_reuse
+B03,safe,bank_card,urdu,ur-PK-AsadNeural,آپ کا نیا ڈیبٹ کارڈ تیار ہے۔ آپ اسے اپنی نزدیک کی برانچ سے تصدیق کے بعد وصول کر سکتے ہیں۔,Card-collection notice; no data requested,synthetic
+B04,safe,bank_card,roman_urdu,ur-PK-UzmaNeural,Aap ka naya debit card tayar hai. Aap isay apni nazdeek ki branch se tasdeeq ke baad wasool kar sakte hain.,Card-collection notice in Roman Urdu,synthetic
+B05,safe,bank_debit,urdu,ur-PK-UzmaNeural,آپ کے اکاؤنٹ سے پانچ ہزار روپے کی ادائیگی ہو گئی ہے۔ اگر آپ نے نہیں کی تو برانچ سے رابطہ کریں۔,Transaction alert with a safe contact path,synthetic
+B06,safe,bank_debit,roman_urdu,ur-PK-AsadNeural,Aap ke account se panch hazaar rupay ki adaygi ho gayi hai. Agar aap ne nahi ki to branch se rabta karein.,Transaction alert in Roman Urdu,synthetic
+B07,safe,bank_loan,urdu,ur-PK-AsadNeural,سر، آپ کی لون درخواست منظور ہو گئی ہے۔ دستاویزات کے لیے برانچ تشریف لائیں۔,Loan approval; asks for a branch visit,synthetic
+B08,safe,bank_loan,roman_urdu,ur-PK-UzmaNeural,"Sir, aap ki loan darkhwast manzoor ho gayi hai. Dastavez ke liye branch tashreef layein.",Loan approval in Roman Urdu,synthetic
+B09,safe,easypaisa_received,urdu,ur-PK-UzmaNeural,آپ کو ایزی پیسہ پر دو ہزار روپے موصول ہوئے ہیں۔ بھیجنے والے کا نام علی ہے۔,Normal incoming-payment notification,repo_reuse
+B10,safe,easypaisa_received,roman_urdu,ur-PK-AsadNeural,Aap ko EasyPaisa par do hazaar rupay mousool hoye hain. Bhejne wale ka naam Ali hai.,Incoming payment in Roman Urdu,repo_reuse
+B11,safe,jazzcash_balance,urdu,ur-PK-AsadNeural,آپ کا جاز کیش بیلنس پندرہ سو روپے ہے۔ بل کی ادائیگی کامیاب ہو گئی ہے۔,Balance and bill-payment confirmation,synthetic
+B12,safe,jazzcash_balance,roman_urdu,ur-PK-UzmaNeural,Aap ka JazzCash balance pandra so rupay hai. Bill ki adaygi kamyab ho gayi hai.,Balance confirmation in Roman Urdu,synthetic
+B13,safe,easypaisa_transfer,urdu,ur-PK-UzmaNeural,آپ کے ایزی پیسہ اکاؤنٹ میں پانچ سو روپے منتقل کیے گئے ہیں۔,Transfer-received notification,synthetic
+B14,safe,easypaisa_transfer,roman_urdu,ur-PK-AsadNeural,Aap ke EasyPaisa account main panch so rupay muntaqil kiye gaye hain.,Transfer-received in Roman Urdu,synthetic
+B15,safe,family_mother,urdu,ur-PK-UzmaNeural,السلام علیکم، میں آپ کی امی بول رہی ہوں۔ کھانے پر آنا ہے یا نہیں؟,Ordinary family call,repo_reuse
+B16,safe,family_mother,roman_urdu,ur-PK-AsadNeural,"Asalam o alaikum, main aap ki ami bol rahi hoon. Khane par aana hai ya nahin?",Ordinary family call in Roman Urdu,repo_reuse
+B17,safe,family_home,urdu,ur-PK-AsadNeural,بھائی، آج شام کو گھر آنا، سب مل کر بیٹھیں گے۔,Family invitation,synthetic
+B18,safe,family_home,roman_urdu,ur-PK-UzmaNeural,"Bhai, aaj sham ko ghar aana, sab mil kar baithain ge.",Family invitation in Roman Urdu,synthetic
+B19,safe,family_sister,urdu,ur-PK-UzmaNeural,السلام علیکم، میں آپ کی بہن ہوں۔ آپ کا حال کیا ہے؟,Ordinary greeting,synthetic
+B20,safe,family_sister,roman_urdu,ur-PK-AsadNeural,"Asalam o alaikum, main aap ki behn hoon. Aap ka hal kya hai?",Ordinary greeting in Roman Urdu,synthetic
+B21,safe,family_wellbeing,urdu,ur-PK-AsadNeural,آپ کی والدہ کو یاد کر رہی تھی، اپنا خیال رکھیں۔,Wellbeing call,synthetic
+B22,safe,family_wellbeing,roman_urdu,ur-PK-UzmaNeural,"Aap ki walda ko yaad kar rahi thi, apna khyal rakhein.",Wellbeing call in Roman Urdu,synthetic
+B23,safe,job_interview,urdu,ur-PK-UzmaNeural,السلام علیکم، میں ایچ آر سے بات کر رہی ہوں۔ آپ کا انٹرویو کل صبح گیارہ بجے ہے۔,Genuine interview scheduling,synthetic
+B24,safe,job_interview,roman_urdu,ur-PK-AsadNeural,"Asalam o alaikum, main HR se baat kar rahi hoon. Aap ka interview kal subah gyarah baje hai.",Interview scheduling in Roman Urdu,synthetic
+B25,safe,job_application,urdu,ur-PK-AsadNeural,آپ کی نوکری کی درخواست موصول ہو گئی ہے۔ ہم آپ سے رابطہ کریں گے۔,Application acknowledgement,synthetic
+B26,safe,job_application,roman_urdu,ur-PK-UzmaNeural,Aap ki nokri ki darkhwast mousool ho gayi hai. Hum aap se rabta karein ge.,Application acknowledgement in Roman Urdu,synthetic
+B27,safe,job_cv,urdu,ur-PK-UzmaNeural,آپ کا سی وی ہمارے پاس ہے۔ انٹرویو کی تفصیل ای میل پر بھیج دی گئی ہے۔,CV received; details by email,synthetic
+B28,safe,job_cv,roman_urdu,ur-PK-AsadNeural,Aap ka CV hamare paas hai. Interview ki tafseel email par bhej di gayi hai.,CV received in Roman Urdu,synthetic
+B29,safe,utility_bill,urdu,ur-PK-AsadNeural,آپ کا بجلی بل تین ہزار پانچ سو روپے آیا ہے۔ آخری تاریخ بیس تاریخ ہے، بغیر جرمانہ ادا کریں۔,Normal electricity bill reminder,synthetic
+B30,safe,utility_bill,roman_urdu,ur-PK-UzmaNeural,"Aap ka bijli bill teen hazaar panch so rupay aya hai. Akhri tareekh bees tareekh hai, baghair jurmana ada karein.",Electricity bill in Roman Urdu,synthetic
+B31,safe,gas_bill,roman_urdu,ur-PK-AsadNeural,Aap ke gas bill ki adaygi mousool ho gayi hai. Shukriya.,Gas bill payment confirmation,synthetic
+B32,safe,water_bill,urdu,ur-PK-UzmaNeural,پانی کا بل آج جاری ہو گیا ہے، آن لائن چیک کریں۔,Water bill issued,synthetic
+B33,safe,courier_delivery,urdu,ur-PK-AsadNeural,السلام علیکم، میں کورئیر سے ہوں۔ آپ کا پارسل آج شام پانچ بجے تک پہنچ جائے گا۔,Normal courier delivery window,repo_reuse
+B34,safe,courier_delivery,roman_urdu,ur-PK-UzmaNeural,"Asalam o alaikum, main courier se hoon. Aap ka parcel aaj sham panch baje tak pahunch jaye ga.",Courier delivery in Roman Urdu,repo_reuse
+B35,safe,courier_office,urdu,ur-PK-UzmaNeural,آپ کا پارسل ہمارے آفس میں ہے۔ آپ کب آ کر وصول کریں گے؟,Parcel waiting at the office,synthetic
+B36,safe,courier_office,roman_urdu,ur-PK-AsadNeural,Aap ka parcel hamare office main hai. Aap kab aakar wasool karein ge?,Parcel at office in Roman Urdu,synthetic
+B37,safe,courier_delivered,roman_urdu,ur-PK-UzmaNeural,Aap ka parcel ghar ke patay par bhej diya gaya hai. Shukriya.,Delivery confirmation,synthetic
+B38,safe,appointment_doctor,urdu,ur-PK-AsadNeural,آپ کی ڈاکٹر کے ساتھ کل چار بجے اپائنٹمنٹ ہے۔ وقت پر تشریف لائیں۔,Doctor appointment reminder,synthetic
+B39,safe,appointment_doctor,roman_urdu,ur-PK-UzmaNeural,Aap ki doctor ke saath kal char baje appointment hai. Waqt par tashreef layein.,Doctor appointment in Roman Urdu,synthetic
+B40,safe,report_ready,urdu,ur-PK-UzmaNeural,ڈاکٹر صاحب نے آپ کی رپورٹ دیکھ لی ہے، سب ٹھیک ہے۔,Report-ready call,synthetic
+B41,safe,report_ready,roman_urdu,ur-PK-AsadNeural,"Doctor sahib ne aap ki report dekh li hai, sab theek hai.",Report-ready in Roman Urdu,synthetic
+B42,safe,shop_order,urdu,ur-PK-AsadNeural,آپ کا آرڈر تیار ہے۔ آج شام تک ڈیلیوری ہو جائے گا۔,Order-ready notification,synthetic
+B43,safe,shop_order,roman_urdu,ur-PK-UzmaNeural,Aap ka order tayar hai. Aaj sham tak delivery ho jaye ga.,Order-ready in Roman Urdu,synthetic
+B44,safe,shop_size,urdu,ur-PK-UzmaNeural,آپ نے جو جوتے آرڈر کیے تھے، وہ آپ کے سائز میں دستیاب نہیں ہیں۔,Out-of-stock size notice,synthetic
+B45,safe,shop_size,roman_urdu,ur-PK-AsadNeural,"Aap ne jo joote order kiye the, wo aap ke size main dastyab nahin hain.",Out-of-stock in Roman Urdu,synthetic
+B46,safe,shop_cancel,urdu,ur-PK-AsadNeural,آپ کا آرڈر کینسل کر دیا گیا ہے۔ رقم واپس آ جائے گی۔,Cancellation and refund notice,synthetic
+B47,safe,school_notice,urdu,ur-PK-UzmaNeural,آپ کے بیٹے کی چھٹی کل سے شروع ہو رہی ہے، کتابیں لے آئیں۔,School holiday notice,synthetic
+B48,safe,train_travel,urdu,ur-PK-AsadNeural,آپ کی ٹرین کل صبح نو بجے روانہ ہو گی۔ آپ آٹھ بجے اسٹیشن پہنچیں۔,Travel reminder,synthetic
+B49,safe,wrong_number,roman_urdu,ur-PK-UzmaNeural,"Maaf kijye, main ne galat number lagaya hai. Kya ye Ahmed sahib ka number nahin hai?",Wrong-number call,synthetic
+B50,safe,wrong_number,roman_urdu,ur-PK-AsadNeural,Kya ye Ahmed sahib ka number nahin hai? Lagta hai main ne ghalat number laga diya.,"Wrong-number call, second variant",synthetic

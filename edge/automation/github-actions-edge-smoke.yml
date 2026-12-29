@@ -1,0 +1,57 @@
+# Copy this file to .github/workflows/edge-smoke.yml to enable it.
+#
+# It is kept under edge/ because this branch intentionally adds no files
+# outside edge/. The workflow runs the deterministic smoke subset:
+#   seed -> 8 short WAVs -> tiny Whisper -> TF-IDF classifier -> report
+#
+# No paid API or secret is required. edge-tts uses its free public endpoint
+# to synthesise the smoke WAVs.
+
+name: edge-smoke
+
+on:
+  push:
+    paths:
+      - "edge/**"
+  pull_request:
+    paths:
+      - "edge/**"
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * 1" # weekly, Monday 03:00 UTC
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: edge/requirements.txt
+
+      - name: Install ffmpeg (with libgsm)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+
+      - name: Install Python dependencies
+        run: pip install -r edge/requirements.txt
+
+      - name: Run smoke pipeline
+        working-directory: edge
+        env:
+          PY: python
+        run: bash automation/smoke.sh
+
+      - name: Upload smoke report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: edge-smoke-report
+          path: edge/reports/smoke_benchmarks.md
+          if-no-files-found: warn

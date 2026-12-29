@@ -1,0 +1,16 @@
+# Fraud Fence offline edge runtime
+# Python 3.10–3.13. System dependency: ffmpeg (with libgsm).
+
+edge-tts==7.4.3
+faster-whisper==1.2.1
+av==15.1.0
+scikit-learn==1.10.0
+numpy==2.6.0
+scipy==1.18.1
+soundfile==0.14.0
+psutil==7.2.2
+joblib>=1.3
+
+# Optional: needed only when the INT8 ONNX transformer is dropped into models/.
+onnxruntime>=1.18
+tokenizers>=0.15

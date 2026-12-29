@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Generated artefacts (recreate with `make audio model`)
+audio/*
+!audio/README.md
+models/*
+!models/README.md
+reports/*
+!reports/README.md
